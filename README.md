@@ -65,10 +65,10 @@ npm install
 ```
 
 ### 3. Environment Setup
-Create a `.env` file in the root directory (or use the preconfigured one):
+Create a `.env` file in the root directory and configure the environment variables:
 ```env
-Port=8080
-mongodb=mongodb://localhost:27017/school-library
+Port=YOUR_PORT_NUMBER
+mongodb=YOUR_MONGODB_URI
 ```
 
 ### 4. Start the Application
